@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #121526;
+    color: #f5f5f5;
+}
+
+header {
+    background-color: #242943;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 3px solid #8a5cff;
+}
+
+header h1 {
+    color: #b9a0ff;
+}
+
+nav {
+    background-color: #1b1e32;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #b9a0ff;
+}
+
+section {
+    text-align: center;
+    padding: 22px;
+    margin: 15px;
+}
+
+.welcome {
+    background-color: #242943;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #b9a0ff;
+}
+
+.game-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 220px;
+    background-color: #242943;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #514477;
+}
+
+.game-card:hover {
+    background-color: #303653;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 600px;
+}
+
+th, td {
+    border: 1px solid #8a5cff;
+    padding: 12px;
+}
+
+th {
+    background-color: #514477;
+}
+
+tr:nth-child(even) {
+    background-color: #242943;
+}
+
+footer {
+    background-color: #1b1e32;
+    text-align: center;
+    padding: 12px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .game-card {
+        width: 80%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
